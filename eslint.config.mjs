@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Plantillas de referencia (porte manual; no son fuente de la app).
+    "resources/**",
   ]),
 ]);
 
